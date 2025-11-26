@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cidinha Calhau | Hair Designer</title>
+    <meta name="description"
+        content="Seu cabelo merece mais do que química: merece arte. Transformações modernas com técnicas inteligentes.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <canvas id="heroCanvas" class="hero-canvas"></canvas>
+        <div class="container">
+            <div class="hero-content">
+                <div class="location-badge">Hortolândia, SP</div>
+                <h1 class="hero-name">Cidinha Calhau</h1>
+                <h2 class="hero-title">Hair Designer</h2>
+                <img src="https://cidinhacalhau.lovable.app/assets/cidinha-profile-Xnk0Vo9b.jpg"
+                    alt="Cidinha Calhau Hair Designer" class="profile-image">
+                <p class="hero-tagline">Seu cabelo merece mais do que química: merece arte</p>
+                <div class="cta-buttons">
+                    <a href="#" class="btn btn-primary" id="btnWhatsApp">Agendar Horário</a>
+                    <a href="#" class="btn btn-secondary" id="btnInstagram">Instagram</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">
+                Sobre a Profissional
+                <span class="title-underline"></span>
+            </h2>
+            <p class="section-description">
+                Com anos de experiência e formação em técnicas avançadas de colorimetria e corte,
+                ofereço um atendimento personalizado que vai além do visual: é sobre autoestima,
+                confiança e bem-estar.
+            </p>
+            <div class="service-chips">
+                <span class="chip">Colorimetria Avançada</span>
+                <span class="chip">Técnicas Modernas</span>
+                <span class="chip">Atendimento Personalizado</span>
+                <span class="chip">Produtos Premium</span>
+                <span class="chip">Resultados Duradouros</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Método Tati Santos Section -->
+    <section id="metodo" class="metodo-section">
+        <div class="container">
+            <h2 class="section-title">
+                Método Tati Santos
+                <span class="title-underline"></span>
+            </h2>
+            <p class="section-description">
+                Eu ajudo mulheres a se sentirem ainda mais lindas com o método Tati Santos.
+                Crio morenas iluminadas e loiros dourados com aquele efeito praiano que parece natural, cheio de brilho
+                e movimento.
+                Meu foco é iluminar sem agredir o cabelo, trazendo leveza, saúde e um resultado sofisticado que combina
+                com cada cliente — do jeitinho que ela é.
+            </p>
+
+            <!-- Método Carousel -->
+            <div class="metodo-carousel">
+                <button class="carousel-btn prev" id="metodoPrev" aria-label="Anterior">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M15 18L9 12L15 6" />
+                    </svg>
+                </button>
+
+                <div class="carousel-track" id="metodoTrack">
+                    <div class="metodo-card">
+                        <img src="https://i.ibb.co/pGCbMH3/Captura-de-tela-2025-11-26-185358.png"
+                            alt="Método Tati Santos">
+                    </div>
+                    <div class="metodo-card">
+                        <img src="https://i.ibb.co/mF5P5RSQ/Captura-de-tela-2025-11-26-185350.png"
+                            alt="Método Tati Santos">
+                    </div>
+                    <div class="metodo-card">
+                        <img src="https://i.ibb.co/6jsz5Dx/Captura-de-tela-2025-11-26-185340.png"
+                            alt="Método Tati Santos">
+                    </div>
+                    <div class="metodo-card">
+                        <img src="https://i.ibb.co/fVPSR6SM/Captura-de-tela-2025-11-26-185331.png"
+                            alt="Método Tati Santos">
+                    </div>
+                    <div class="metodo-card">
+                        <img src="https://i.ibb.co/YTBSMpCb/Captura-de-tela-2025-11-26-185321.png"
+                            alt="Método Tati Santos">
+                    </div>
+                </div>
+
+                <button class="carousel-btn next" id="metodoNext" aria-label="Próximo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 18L15 12L9 6" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <h2 class="section-title">
+                Nossos Serviços
+                <span class="title-underline"></span>
+            </h2>
+
+            <!-- Services Carousel -->
+            <div class="services-carousel">
+                <button class="carousel-btn prev" id="servicesPrev" aria-label="Anterior">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M15 18L9 12L15 6" />
+                    </svg>
+                </button>
+
+                <div class="carousel-track" id="servicesTrack">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2L2 7L12 12L22 7L12 2Z" />
+                                <path d="M2 17L12 22L22 17" />
+                                <path d="M2 12L12 17L22 12" />
+                            </svg>
+                        </div>
+                        <h3>Alisamento Premium</h3>
+                        <p>Técnicas modernas de alisamento que respeitam a saúde dos fios, com resultados naturais e
+                            duradouros.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M20.59 13.41L13.42 20.58C13.2343 20.766 13.0137 20.9135 12.7709 21.0141C12.5281 21.1148 12.2678 21.1666 12.005 21.1666C11.7422 21.1666 11.4819 21.1148 11.2391 21.0141C10.9963 20.9135 10.7757 20.766 10.59 20.58L2 12V2H12L20.59 10.59C20.9625 10.9647 21.1716 11.4716 21.1716 12C21.1716 12.5284 20.9625 13.0353 20.59 13.41Z" />
+                                <path d="M7 7H7.01" />
+                            </svg>
+                        </div>
+                        <h3>Cortes Personalizados</h3>
+                        <p>Cortes sob medida que valorizam seu formato de rosto e estilo pessoal, com técnicas de
+                            visagismo.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10" />
+                                <path d="M12 6V12L16 14" />
+                            </svg>
+                        </div>
+                        <h3>Loiros & Castanhos</h3>
+                        <p>Especialização em colorimetria avançada, balayage, luzes e tonalizações que realçam sua
+                            beleza natural.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M21 16V8C20.9996 7.64927 20.9071 7.30481 20.7315 7.00116C20.556 6.69751 20.3037 6.44536 20 6.27L13 2.27C12.696 2.09446 12.3511 2.00205 12 2.00205C11.6489 2.00205 11.304 2.09446 11 2.27L4 6.27C3.69626 6.44536 3.44398 6.69751 3.26846 7.00116C3.09294 7.30481 3.00036 7.64927 3 8V16C3.00036 16.3507 3.09294 16.6952 3.26846 16.9988C3.44398 17.3025 3.69626 17.5546 4 17.73L11 21.73C11.304 21.9055 11.6489 21.9979 12 21.9979C12.3511 21.9979 12.696 21.9055 13 21.73L20 17.73C20.3037 17.5546 20.556 17.3025 20.7315 16.9988C20.9071 16.6952 20.9996 16.3507 21 16Z" />
+                            </svg>
+                        </div>
+                        <h3>Ondas & Texturização</h3>
+                        <p>Criação de ondas naturais e texturizações modernas para um visual despojado e sofisticado.
+                        </p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="5" />
+                                <path d="M12 1v6m0 6v6M1 12h6m6 0h6" />
+                            </svg>
+                        </div>
+                        <h3>Moreno Iluminado</h3>
+                        <p>Técnica sofisticada que realça tons naturais com iluminação estratégica, perfeita para
+                            cabelos morenos.</p>
+                    </div>
+                </div>
+
+                <button class="carousel-btn next" id="servicesNext" aria-label="Próximo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 18L15 12L9 6" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section id="results" class="results-section">
+        <div class="container">
+            <h2 class="section-title">
+                Nossos Resultados
+                <span class="title-underline"></span>
+            </h2>
+
+            <div class="results-carousel">
+                <button class="carousel-btn prev" id="resultsPrev" aria-label="Anterior">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M15 18L9 12L15 6" />
+                    </svg>
+                </button>
+
+                <div class="carousel-track" id="resultsTrack">
+                    <div class="result-card">
+                        <img src="https://i.ibb.co/VWBLYqQt/hhjk.jpg" alt="Transformação">
+                    </div>
+                    <div class="result-card">
+                        <img src="https://i.ibb.co/8D3PSysS/jhgkgjggjh.jpg" alt="Transformação">
+                    </div>
+                    <div class="result-card">
+                        <img src="https://i.ibb.co/1GLKCbZF/kjghkgjh.jpg" alt="Transformação">
+                    </div>
+                    <div class="result-card">
+                        <img src="https://i.ibb.co/RGMFGp3g/klhkll.jpg" alt="Transformação">
+                    </div>
+                    <div class="result-card">
+                        <img src="https://i.ibb.co/7tKbjjKw/lhgkjgjk.jpg" alt="Transformação">
+                    </div>
+                    <div class="result-card">
+                        <img src="https://i.ibb.co/4wHL29tn/lhjhghfvj.jpg" alt="Transformação">
+                    </div>
+                    <div class="result-card">
+                        <img src="https://i.ibb.co/F4FdC9Hg/Whats-App-Image-2025-11-26-at-18-45-07.jpg"
+                            alt="Transformação">
+                    </div>
+                </div>
+
+                <button class="carousel-btn next" id="resultsNext" aria-label="Próximo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 18L15 12L9 6" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section id="contact" class="cta-section">
+        <div class="container">
+            <h2 class="cta-title">Pronta para sua transformação?</h2>
+            <p class="cta-description">Entre em contato e agende seu horário</p>
+
+            <div class="contact-buttons">
+                <a href="#" class="contact-btn" id="ctaWhatsApp" aria-label="WhatsApp">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+                    </svg>
+                    <span>WhatsApp</span>
+                </a>
+
+                <a href="#" class="contact-btn" id="ctaInstagram" aria-label="Instagram">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                    </svg>
+                    <span>Instagram</span>
+                </a>
+
+                <a href="#" class="contact-btn" id="ctaLocation" aria-label="Localização">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path
+                            d="M21 10C21 17 12 23 12 23C12 23 3 17 3 10C3 7.61305 3.94821 5.32387 5.63604 3.63604C7.32387 1.94821 9.61305 1 12 1C14.3869 1 16.6761 1.94821 18.364 3.63604C20.0518 5.32387 21 7.61305 21 10Z" />
+                        <circle cx="12" cy="10" r="3" />
+                    </svg>
+                    <span>Localização</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Cidinha Calhau</h3>
+                    <p>Hair Designer</p>
+                </div>
+                <div class="footer-links">
+                    <a href="https://wa.me/5519993356241" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                    <a href="https://instagram.com/cidinhacalhau" target="_blank"
+                        rel="noopener noreferrer">Instagram</a>
+                    <a href="https://share.google/4OJluSvGH0TSUb5RM" target="_blank"
+                        rel="noopener noreferrer">Localização</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Cidinha Calhau Hair Designer. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
