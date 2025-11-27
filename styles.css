@@ -372,6 +372,8 @@ h3 {
     display: flex;
     gap: 30px;
     overflow-x: auto;
+    overflow-y: hidden;
+    padding: 20px 10px;
     scroll-behavior: smooth;
     scrollbar-width: none;
     -ms-overflow-style: none;
@@ -474,11 +476,14 @@ h3 {
     border-radius: 20px;
     overflow: hidden;
     cursor: pointer;
+    border: 2px solid var(--accent-gold);
+    box-shadow: 0 10px 30px rgba(232, 196, 104, 0.2);
     transition: var(--transition-smooth);
 }
 
 .result-card:hover {
-    transform: scale(1.05);
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(232, 196, 104, 0.3);
 }
 
 .result-card img {
